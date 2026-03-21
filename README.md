@@ -21,4 +21,4 @@ This project involves manual testing of an e-commerce web application.
 - Web Browser
 
 ## Author
-Your Name
+Carolina Sherin
